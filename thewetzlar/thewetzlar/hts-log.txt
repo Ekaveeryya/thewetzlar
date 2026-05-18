@@ -1,0 +1,49 @@
+HTTrack3.49-6 launched on Wed, 04 Feb 2026 09:07:37 at https://thewetzlar.com/
+(httrack https://thewetzlar.com/ -O /home/kali/thewetzlar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+09:18:03	Warning: 	File not parsed, looks like binary: thewetzlar.com/wp-content/plugins/sr6/assets/css/openhand.cur
+09:18:03	Warning: 	File not parsed, looks like binary: thewetzlar.com/wp-content/plugins/sr6/assets/css/closedhand.cur
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=36
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=36 to https://thewetzlar.com/wetzlar-resort-muvattupuzha/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=38
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=38 to https://thewetzlar.com/accommodation-muvattupuzha/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=103
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=103 to https://thewetzlar.com/dining/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=105
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=105 to https://thewetzlar.com/facilities/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=162
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=162 to https://thewetzlar.com/amenities/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=155
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=155 to https://thewetzlar.com/chairman-message/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=147
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=147 to https://thewetzlar.com/banquets/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=125
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=125 to https://thewetzlar.com/kirana-ayurvedic-spa/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=127
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=127 to https://thewetzlar.com/ayurvedic-therapies/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=129
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=129 to https://thewetzlar.com/ayurveda-wellness-programs/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=131
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=131 to https://thewetzlar.com/ayurvedic-rejuvenation-packages/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=122
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=122 to https://thewetzlar.com/ayurvedic-beauty-care-packages/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=135
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=135 to https://thewetzlar.com/ayurvedic-health-care-packages/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=137
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=137 to https://thewetzlar.com/ayurveda-terms-conditions/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=107
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=107 to https://thewetzlar.com/tariff/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=40
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=40 to https://thewetzlar.com/gallery/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=44
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=44 to https://thewetzlar.com/contact/
+09:18:03	Warning: 	Moved Permanently for https://thewetzlar.com/?p=317
+09:18:03	Warning: 	File has moved from https://thewetzlar.com/?p=317 to https://thewetzlar.com/activities/
+
+HTTrack Website Copier/3.49-6 mirror complete in 10 minutes 26 seconds : 379 links scanned, 359 files written (28895824 bytes overall) [26961882 bytes received at 43070 bytes/sec], 2842085 bytes transferred using HTTP compression in 19 files, ratio 27%
+(No errors, 38 warnings, 0 messages)
